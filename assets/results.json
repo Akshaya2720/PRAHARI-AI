@@ -1,0 +1,226 @@
+{
+  "metrics": {
+    "cases": 21,
+    "retrieval_precision": 1.0,
+    "contradiction_precision": 1.0,
+    "contradiction_recall": 1.0,
+    "citation_validity": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "authority_accuracy": 1.0,
+    "counterfactual_consistency": 1.0,
+    "mean_seconds": 0.0964
+  },
+  "cases": [
+    {
+      "query": "Equipment inspection interval",
+      "retrieved": [
+        "C26",
+        "M24",
+        "REG"
+      ],
+      "open_conflict": true,
+      "revised": [
+        "C26"
+      ]
+    },
+    {
+      "query": "How often is equipment inspected?",
+      "retrieved": [
+        "C26",
+        "M24",
+        "REG"
+      ],
+      "open_conflict": true,
+      "revised": []
+    },
+    {
+      "query": "Inspection schedule",
+      "retrieved": [
+        "C26",
+        "M24",
+        "REG"
+      ],
+      "open_conflict": true,
+      "revised": [
+        "M24"
+      ]
+    },
+    {
+      "query": "Equipment checks",
+      "retrieved": [
+        "C26",
+        "M24",
+        "REG"
+      ],
+      "open_conflict": true,
+      "revised": []
+    },
+    {
+      "query": "Training registration deadline",
+      "retrieved": [
+        "T24",
+        "T26"
+      ],
+      "open_conflict": true,
+      "revised": [
+        "T26"
+      ]
+    },
+    {
+      "query": "When does training registration close?",
+      "retrieved": [
+        "T24",
+        "T26"
+      ],
+      "open_conflict": true,
+      "revised": [
+        "T24"
+      ]
+    },
+    {
+      "query": "Training registration",
+      "retrieved": [
+        "T24",
+        "T26"
+      ],
+      "open_conflict": true,
+      "revised": [
+        "T24"
+      ]
+    },
+    {
+      "query": "Visitor guestbook",
+      "retrieved": [
+        "V26",
+        "VIS"
+      ],
+      "open_conflict": true,
+      "revised": [
+        "V26"
+      ]
+    },
+    {
+      "query": "Should visitors sign the guestbook?",
+      "retrieved": [
+        "V26",
+        "VIS"
+      ],
+      "open_conflict": true,
+      "revised": [
+        "VIS"
+      ]
+    },
+    {
+      "query": "Guestbook signature",
+      "retrieved": [
+        "V26",
+        "VIS"
+      ],
+      "open_conflict": true,
+      "revised": [
+        "V26"
+      ]
+    },
+    {
+      "query": "Quality sampling copies",
+      "retrieved": [
+        "QA",
+        "REV"
+      ],
+      "open_conflict": false,
+      "revised": [
+        "QA"
+      ]
+    },
+    {
+      "query": "Quality sampling",
+      "retrieved": [
+        "QA",
+        "REV"
+      ],
+      "open_conflict": false,
+      "revised": [
+        "REV"
+      ]
+    },
+    {
+      "query": "How many copies for quality sampling?",
+      "retrieved": [
+        "QA",
+        "REV"
+      ],
+      "open_conflict": false,
+      "revised": [
+        "QA"
+      ]
+    },
+    {
+      "query": "Archive review frequency",
+      "retrieved": [
+        "ARC",
+        "EXP"
+      ],
+      "open_conflict": false,
+      "revised": [
+        "ARC"
+      ]
+    },
+    {
+      "query": "Archive review",
+      "retrieved": [
+        "ARC",
+        "EXP"
+      ],
+      "open_conflict": false,
+      "revised": []
+    },
+    {
+      "query": "Records retention",
+      "retrieved": [
+        "REC"
+      ],
+      "open_conflict": false,
+      "revised": [
+        "REC"
+      ]
+    },
+    {
+      "query": "Library loans",
+      "retrieved": [
+        "LIB"
+      ],
+      "open_conflict": false,
+      "revised": []
+    },
+    {
+      "query": "How long can I borrow library books?",
+      "retrieved": [
+        "LIB"
+      ],
+      "open_conflict": false,
+      "revised": []
+    },
+    {
+      "query": "Stationery orders",
+      "retrieved": [
+        "ST"
+      ],
+      "open_conflict": false,
+      "revised": []
+    },
+    {
+      "query": "Stationery signatures",
+      "retrieved": [
+        "ST"
+      ],
+      "open_conflict": false,
+      "revised": []
+    },
+    {
+      "query": "Cafeteria menu",
+      "retrieved": [],
+      "open_conflict": false,
+      "revised": []
+    }
+  ]
+}
