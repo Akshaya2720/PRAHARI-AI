@@ -16,17 +16,31 @@ PRAHARI retrieves passages, checks authority and runs a second evaluation on a c
 
 ## Windows 11 setup
 
-Install [Python 3.11](https://www.python.org/downloads/release/python-3119/) with the Windows launcher and [Ollama for Windows](https://ollama.com/download/windows). Open Ollama. Use a PowerShell terminal in the project directory. The initial installation downloads packages and two model weights. Normal operation uses local files and localhost. No API key is needed.
+Install [Ollama for Windows](https://ollama.com/download/windows) and open it. Keep Python 3.14 installed. The project uses its own 64-bit Python 3.11 environment. If [Python Install Manager](https://docs.python.org/3/using/windows.html) is available as `pymanager.exe`, setup can install the missing 3.11 runtime alongside your default Python. With the legacy launcher, install [Python 3.11 x64](https://www.python.org/downloads/release/python-3119/) first. Use a PowerShell terminal in the project directory. The initial installation downloads packages and two model weights. Normal operation uses local files and localhost. No API key is needed.
 
 For a Git checkout, start here. For an extracted archive, open its project folder directly.
 
 ```powershell
 git clone https://github.com/Akshaya2720/PRAHARI-AI.git
 cd PRAHARI-AI
-py -3.11 --version
 ollama --version
 .\scripts\setup.ps1
 ```
+
+For an existing checkout that stopped with “No runtime installed that matches 3.11”, run the following from the project directory.
+
+```powershell
+git pull --ff-only
+.\scripts\setup.ps1
+```
+
+If the manager is unavailable by name but your launcher supports `py install`, run `py install 3.11` and retry. Setup preserves an incompatible or incomplete .venv. Use a fresh checkout or rename that folder before retrying.
+
+| PowerShell command | Purpose |
+|---|---|
+| `.\scripts\setup.ps1 -CheckOnly` | Check Python 3.11 x64 and the Ollama service before dependency installation |
+| `.\scripts\setup.ps1 -NoLaunch` | Finish installation and indexing without starting Streamlit |
+| `.\scripts\setup.ps1 -Offline` | Reuse the installed environment, local Qwen and MiniLM without downloading packages or reseeding the vault |
 
 Open [127.0.0.1:8501](http://127.0.0.1:8501). The setup script creates a virtual environment, checks dependencies, downloads Qwen and MiniLM, generates the demo, and starts Streamlit. If local policy blocks scripts, use the commands below with the virtual environment's Python directly. Keep Windows security controls enabled.
 
